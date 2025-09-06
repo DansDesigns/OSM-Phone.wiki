@@ -40,7 +40,7 @@ The chosen screen is a Waveshare 6.25" IPS 5-point Touchscreen with HDMI input -
 ***
 **Peripherals**
 
-Using an internal USB hub controller, Camera, 2nd SDcard, Radio Module & POGO Pins all become accessible by any SBC.
+Using an internal USB hub controller, Camera, 2nd SDcard, Radio Module, USB-A 2.0 port & POGO Pins all become accessible by any SBC.
 
 I2C and UART ports are available for easy interfacing with other devices.
 
