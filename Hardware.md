@@ -34,7 +34,7 @@ Android & Linux compatible
 The chosen screen is a Waveshare 6.25" IPS 5-point Touchscreen with HDMI input - allowing for multiple SBC to be utilised.
 
 (currently in discussion with Waveshare about replacing the full size HDMI and USB-C ports with a 24-pin board-to-board connector) 
-720 x 1560 resolution
+
 
 ***
 **Peripherals**
@@ -43,8 +43,9 @@ Using an internal USB hub controller, Camera, 2nd SDcard, Radio Module & POGO Pi
 
 I2C and UART ports are available for easy interfacing with other devices.
 
-A 3-way Rocker switch with quick change menu to swap between Volume, Mouse Scroll & Keyboard Arrow Select
-x2 User Programmable Buttons (Default Actions are Close Current App & Right-Click Menu)
+A 3-way Rocker switch with quick change menu to swap between Volume, Mouse Scroll & Keyboard Arrow Select.
+
+x2 User Programmable Buttons (Default Actions are Close Current App & Right-Click Menu).
 
 
 ***
