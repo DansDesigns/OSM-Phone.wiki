@@ -1,6 +1,6 @@
 **OS**
 
-Android or Linux are compatible with many of the SBC's.
+Both Android & Linux are compatible with many of the SBC's.
 
 However due to Android HAL Drivers not being compatible with some of the Hardware.
 
