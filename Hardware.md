@@ -11,13 +11,14 @@ CM Modules:
 * Radxa CM3
 * Waveshare Core3566
 
-Zero Modules:
+Modules with Adaptors:
 * BananaPi M2 Zero
 * RPi Zero 2W
 * OrangePi Zero 2W
 * Radxa Zero
 * Radxa A7Z
 * MangoPi Quad
+* NanoPi Neo Air
 
 ***
 **Radio Module**
