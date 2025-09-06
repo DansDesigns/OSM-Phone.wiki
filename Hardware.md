@@ -1,7 +1,7 @@
 ***
 **CPU, Ram, Wifi, BT, etc**
 
-A Raspberry-Pi Compute Module 4 (CM4) compatible socket allows for a variety of Single Board Computers (SBC's) to be used, along with a Raspberry-Pi Zero 2W adaptor board, the following SBC's can be utilised:
+A Raspberry-Pi Compute Module 4 (CM4) compatible socket allows for a variety of Single Board Computers (SBC's) to be used, along with a Raspberry-Pi Zero 2W (and other) adaptor board, the following SBC's can be utilised:
 
 
 CM Modules:
