@@ -6,10 +6,12 @@ A Raspberry-Pi Compute Module 4 (CM4) compatible socket allows for a variety of 
 
 CM Modules:
 * RPi CM4
-* RPi CM5*
+* RPi CM5
 * BananaPi CM4
 * Radxa CM3
 * Waveshare Core3566
+
+(note, not all features will be available)
 
 Modules with Adaptors:
 * BananaPi M2 Zero
