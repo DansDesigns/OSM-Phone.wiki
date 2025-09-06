@@ -1,5 +1,7 @@
 OSM-Phone - Open. Smart. Modular
+
 Buy Once - Upgrade Forever!
+
 Designed to last Decades!
 
 
