@@ -54,13 +54,3 @@ x2 User Programmable Buttons (Default Actions are Close Current App & Right-Clic
 Adding the Battery, Battery Charging Circuit, Power Converter & Wireless Charger to a Removable Back Panel,
 gives more space on the Motherboard and allows for variation in feel, style, battery capacity and battery voltage.
 
-***
-**OS**
-
-Android or Linux are compatible with many of the SBC's.
-
-However due to Android HAL Drivers not being compatible with some of the Hardware.
-
-We are going with a custom, Nature inspired Linux Desktop.
-
-Made in PyQT (PySide) with Native Android App Support via Waydroid and Google Services Spoofing with microG.
