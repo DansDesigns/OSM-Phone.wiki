@@ -1,9 +1,8 @@
-OSM-Phone - Open. Smart. Modular
+**OSM-Phone** - **O**pen. **S**mart. **M**odular
 
 Buy Once - Upgrade Forever!
 
-Designed to last Decades!
-
+***
 
 Forget planned obsolescence, forget e-waste — OSM-Phone is the last phone you'll ever buy.
 
