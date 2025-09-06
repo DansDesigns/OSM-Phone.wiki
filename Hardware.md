@@ -27,14 +27,13 @@ Modules with Adaptors:
 
 An M.2 socket dedicated for Mobile Data Radio Modules, enables future upgrades from 4g to 5g and beyond!
 
-Current 4g Radio Module is the SIM7600G-H-M.2 from Waveshare
+Current 4g Radio Module is the **SIM7600G-H-M.2** from Waveshare
 
-Android & Linux compatible
 
 ***
 **Screen**
 
-The chosen screen is a Waveshare 6.25" IPS 5-point Touchscreen with HDMI input - allowing for multiple SBC to be utilised.
+The chosen screen is a **Waveshare 6.25" HDMI** IPS 5-point Touchscreen. The HDMI input allows for multiple SBC to be utilised.
 
 (currently in discussion with Waveshare about replacing the full size HDMI and USB-C ports with a 24-pin board-to-board connector) 
 
