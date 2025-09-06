@@ -63,4 +63,4 @@ However due to Android HAL Drivers not being compatible with some of the Hardwar
 
 We are going with a custom, Nature inspired Linux Desktop.
 
-Made in PyQT (PySide) with Native Android App Support via Waydroid, Google Services Spoofing with microG and 
+Made in PyQT (PySide) with Native Android App Support via Waydroid and Google Services Spoofing with microG.
