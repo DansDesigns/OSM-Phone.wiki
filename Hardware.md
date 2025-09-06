@@ -53,5 +53,5 @@ x2 User Programmable Buttons (Default Actions are Close Current App & Right-Clic
 **Removable Battery Panel**
 
 Adding the Battery, Battery Charging Circuit, Power Converter & Wireless Charger to a Removable Back Panel,
-gives more space on the Motherboard and allows for variation in feel, style, battery capacity and battery voltage.
+gives more space on the Motherboard and allows for variation in feel, style, battery capacity and battery pack design.
 
