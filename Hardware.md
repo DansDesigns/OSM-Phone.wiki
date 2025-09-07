@@ -71,5 +71,3 @@ Pads:
 * I2C SCL Battery Monitor Clock
 
 Battery Panel will have a magnetic pad in each corner (or in the middle top and bottom), and the Phone Case will have Magnets allowing for secure but easy swapping of Battery Panels.
-
-
