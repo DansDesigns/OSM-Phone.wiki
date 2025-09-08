@@ -59,7 +59,7 @@ Adding the Battery, Battery Charging Circuit, Power Converter & Wireless Charger
 gives more space on the Motherboard and allows for variation in feel, style, battery capacity and battery pack design.
 
 
-Spring Contacts on the Motherboard will connect with Copper Pads on the Battery Panel - Contacts & Pads could be mirrored on both sides of the Phone to allow the Battery Panel to be placed in either orientation.
+Spring Contacts on the Motherboard connect with Copper Pads on the Battery Panel
 
 Pads:
 * 5v (from Power Converter)
@@ -70,4 +70,4 @@ Pads:
 * I2C SDA Battery Monitor Data
 * I2C SCL Battery Monitor Clock
 
-Battery Panel will have a magnetic pad in each corner (or in the middle top and bottom), and the Phone Case will have Magnets allowing for secure but easy swapping of Battery Panels.
+Battery Panel has a magnetic pad in each corner (or in the middle top and bottom), the Phone Case also has Magnets allowing for secure but easy swapping of Battery Panels.
