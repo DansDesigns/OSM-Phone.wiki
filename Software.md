@@ -16,8 +16,8 @@ Inspired by the life cycle of Trees.
 
 Starting from a Seed, Trunk, Branches and Leaves grow to display Notifications, Applications, Files or Running Applications.
 
-Apps will be forced fullscreen with no window borders when in Portrait Mode.
+Apps are be forced fullscreen with no window borders when in Portrait Mode.
 
-When in Landscape Mode, the GUI will shift to a standard Desktop where apps will be floating with window borders, display a taskbar and applications menu.
+When in Landscape Mode, the GUI will shift to a standard Desktop where apps are floating with window borders, display a taskbar and applications menu.
 
-Because the GUI will be built with PyQT, any QT based linux application will work (maybe GTK too), so the standard Debian software packages will be accessible.
+Because the GUI is built with PyQT, any QT based linux application will work (maybe GTK too), so the standard Debian software packages are accessible.
